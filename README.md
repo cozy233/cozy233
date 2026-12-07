@@ -10,7 +10,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/yalongwastaken/git-koi"><img src="koi/koi.gif" width="256" alt="My GitHub contribution koi" /></a>
+  <a href="https://github.com/yalongwastaken/git-koi"><img src="koi/koi.gif" width="384" alt="My GitHub contribution koi" /></a>
 </p>
 
 <hr>

@@ -1,32 +1,64 @@
-<h1 align="center">Hi, I'm Jiaxin 👋</h1>
+<h1 align='center'> Nice to meet you, I'm Jiaxin 🙇🏻‍♂️ </h1>
 
-<p align="center">
-  I study artificial intelligence at UNSW. I work with short-video watch histories, climate records, and images of crop pests.
+<p align='center'>
+  If you're interested in working on projects together, feel free to reach out.
+</p>
+
+<p align='center'>
+  <a href="https://github.com/cozy233/cozy233/issues"><img src="https://img.shields.io/badge/GitHub_Issues-24292F?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="GitHub Issues" /></a>&nbsp;&nbsp;&nbsp;&nbsp;
+  <a href="https://leetcode.cn/u/cozy233/"><img src="https://img.shields.io/badge/LeetCode_CN-292929?style=for-the-badge&amp;logo=leetcode&amp;logoColor=FFA116" alt="LeetCode CN" /></a>
 </p>
 
 <p align="center">
-  <img alt="Python" src="https://img.shields.io/badge/Python-3776AB?style=flat-square&amp;logo=python&amp;logoColor=white">
-  <img alt="PyTorch" src="https://img.shields.io/badge/PyTorch-B83822?style=flat-square&amp;logo=pytorch&amp;logoColor=white">
-  <img alt="Keras" src="https://img.shields.io/badge/Keras-C32B37?style=flat-square&amp;logo=keras&amp;logoColor=white">
-  <img alt="Jupyter" src="https://img.shields.io/badge/Jupyter-995018?style=flat-square&amp;logo=jupyter&amp;logoColor=white">
+  <a href="https://github.com/yalongwastaken/git-koi"><img src="koi/koi.gif" width="256" alt="My GitHub contribution koi" /></a>
 </p>
 
-### 🌱 What I'm exploring
+<hr>
 
-What did a recommender know *before* it showed someone a video? In my [short-video recommendation project](https://github.com/cozy233/short-video-offline-rl), I used 12.5 million KuaiRec watch records to reconstruct each viewer's history as the system would have seen it at the time. I'm using those histories to design an offline reinforcement learning experiment.
+<h4> 💻 Software I've been using ...</h4>
 
-### 🛠️ Two projects from UNSW
+<p>
+  <img src="https://img.shields.io/badge/C-00599C?style=for-the-badge&amp;logo=c&amp;logoColor=white" alt="C" />&nbsp;&nbsp;
+  <img src="https://img.shields.io/badge/Python-FFD43B?style=for-the-badge&amp;logo=python&amp;logoColor=3776AB" alt="Python" />&nbsp;&nbsp;
+  <img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&amp;logo=pytorch&amp;logoColor=white" alt="PyTorch" />&nbsp;&nbsp;
+  <img src="https://img.shields.io/badge/Jupyter-E47918?style=for-the-badge&amp;logo=jupyter&amp;logoColor=white" alt="Jupyter" />&nbsp;&nbsp;
+  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&amp;logo=git&amp;logoColor=white" alt="Git" />
+</p>
 
-**[Forecasting the Niño3.4 index](https://github.com/cozy233/nino34-forecasting)** · Can one neural network predict six months of Pacific sea surface temperature anomalies as well as a separate network for each horizon? In my experiments, the weighted six-output model and the six separate networks both averaged about 0.476 RMSE across the forecast horizons on the held-out set.
+<hr>
 
-<details>
-  <summary>See how forecast accuracy changes from one to six months ahead</summary>
+<h4> 🌱 I'm currently learning ...</h4>
 
-  <p><img src="https://raw.githubusercontent.com/cozy233/nino34-forecasting/main/docs/hidden_results.png" alt="Forecast error rises and correlation falls with longer lead times on the 90-month evaluation set."></p>
-</details>
+<p>
+  <img src="https://img.shields.io/badge/Recommender_Systems-335D92?style=for-the-badge" alt="Recommender Systems" />&nbsp;&nbsp;
+  <img src="https://img.shields.io/badge/SASRec-366F73?style=for-the-badge" alt="SASRec" />&nbsp;&nbsp;
+  <img src="https://img.shields.io/badge/Offline_Reinforcement_Learning-665198?style=for-the-badge" alt="Offline Reinforcement Learning" />&nbsp;&nbsp;
+  <img src="https://img.shields.io/badge/Conservative_Q--Learning-4E596D?style=for-the-badge" alt="Conservative Q-Learning" />
+</p>
 
-**[Finding pests in crop images](https://github.com/cozy233/agropest-detection)** · Our team worked on detecting 12 kinds of agricultural pests. This repository contains the Faster R-CNN part of the project, including tools for checking bounding boxes and measuring detection accuracy.
+<hr>
 
-### 🎮 Beyond machine learning
+<h4> 🎮 How I spend my spare time ...</h4>
 
-I designed the third level of a first-person horror puzzle game set in a twisted version of UNSW's Main Library. Using Unreal Engine Blueprints, I made the lights fade as the timer ran down and a doll turn to watch the player walk past.
+<p>
+  <a href="https://store.steampowered.com/"><img src="https://img.shields.io/badge/Steam-171A21?style=for-the-badge&amp;logo=steam&amp;logoColor=white" alt="Steam" /></a>&nbsp;&nbsp;&nbsp;
+  <a href="https://store.steampowered.com/app/105600/Terraria/"><img src="https://img.shields.io/badge/Terraria-42733A?style=for-the-badge" alt="Terraria" /></a>
+</p>
+
+<hr>
+
+<h4> 📊 My hours ...</h4>
+<!--START_SECTION:waka-->
+
+```txt
+Total coding time    —
+```
+
+<!--END_SECTION:waka-->
+
+<hr>
+
+<h4> :godmode: LeetCode ...</h4>
+<a href="https://leetcode.cn/u/cozy233/">
+  <img src="https://leetcard.jacoblin.cool/cozy233?site=cn" alt="LeetCode China stats for cozy233" />
+</a>
